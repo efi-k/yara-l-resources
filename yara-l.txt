@@ -21,3 +21,5 @@ https://docs.cloud.google.com/chronicle/docs/ingestion/default-parsers/winevtlog
 https://docs.cloud.google.com/chronicle/docs/ingestion/default-parsers/corelight
 https://www.youtube.com/watch?v=P_tzIcjXWoM
 https://github.com/corelight/CorelightForSecOps
+https://docs.cloud.google.com/chronicle/docs/yara-l/transition_spl_yaral
+
